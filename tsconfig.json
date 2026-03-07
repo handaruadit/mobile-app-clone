@@ -1,0 +1,13 @@
+{
+    "extends": "expo/tsconfig.base",
+    "compilerOptions": {
+        "module": "es2015",
+        "moduleResolution": "bundler",
+        "baseUrl": ".",
+        "types": ["react-native", "jest", "node"],
+        "skipLibCheck": true,
+        "paths": {
+            "@/*": ["app/*"]
+        }
+    }
+}
